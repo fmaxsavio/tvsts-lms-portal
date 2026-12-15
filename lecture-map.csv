@@ -1,0 +1,56 @@
+﻿Module,Pillar,Topic,Video,Start (s),End (s),Duration (s),YouTube
+1,Industry 4.0 foundations,Industrial revolutions,W1_L1.1: Course outline,0,1514,1514,https://www.youtube.com/watch?v=Z7gIzN-b8zE&t=0s
+1,Industry 4.0 foundations,Industrial revolutions,W1_L1.2: Origins of industry 4.0,0,566,566,https://www.youtube.com/watch?v=uXw5MbwK0i4&t=0s
+1,Industry 4.0 foundations,Industrial revolutions,W1_L1.3: Progression of industrial era,0,496,496,https://www.youtube.com/watch?v=PWtqG00i_E8&t=0s
+1,Industry 4.0 foundations,Industrial revolutions,W1_L1.4: Examples of four industrial era,0,830,830,https://www.youtube.com/watch?v=NehbaKE5BCw&t=0s
+1,Industry 4.0 foundations,Industrial revolutions,W1_L1.5: Revolution or evolution,0,670,670,https://www.youtube.com/watch?v=dF1WSyLzNKA&t=0s
+1,Industry 4.0 foundations,Digital transformation,"W10_L10.1: Digitization, digitalization and digital transformation",0,2260,2260,https://www.youtube.com/watch?v=AlrEK4_NEn8&t=0s
+1,Industry 4.0 foundations,Digital transformation,W10_L10.2: Digitalization in manufacturing industry,0,864,864,https://www.youtube.com/watch?v=nd3w_0YgGEo&t=0s
+2,Smart factory layout,Layout types and production cells,W2_L2.1: Facility layout - introduction and types,0,1780,1780,https://www.youtube.com/watch?v=quiDAogF0vk&t=0s
+2,Smart factory layout,Layout types and production cells,"W2_L2.2: Facility layout - process layout, group technology layout and layout spectrum",0,1868,1868,https://www.youtube.com/watch?v=NCuX7cTwaCw&t=0s
+2,Smart factory layout,Layout types and production cells,W2_L2.3: Facility layout - fixed position layout,0,826,826,https://www.youtube.com/watch?v=5yBLxxiv3-M&t=0s
+2,Smart factory layout,Line balancing and optimization,W2_L2.4: Optimizing a product layout,0,1685,1685,https://www.youtube.com/watch?v=0ra-8m71OCU&t=0s
+2,Smart factory layout,Line balancing and optimization,Optimization and their use cases,0,1041,1041,https://www.youtube.com/watch?v=TU_fRMn8N6E&t=0s
+3,Facility location analytics,Single-site decisions,W3_L3.1: Facility location,0,907,907,https://www.youtube.com/watch?v=qxDoD45W5bY&t=0s
+3,Facility location analytics,Single-site decisions,W3_L3.2: Single dimension - single facility problem,0,1530,1530,https://www.youtube.com/watch?v=VKAcCBS-N8Y&t=0s
+3,Facility location analytics,Single-site decisions,W3_L3.3: Two dimensions - single facility problem,0,1513,1513,https://www.youtube.com/watch?v=IQWnruOBlog&t=0s
+3,Facility location analytics,Multi-site networks,W3_L3.4: Introduction to multiple facilities location,0,899,899,https://www.youtube.com/watch?v=wvFwYXjHvnM&t=0s
+3,Facility location analytics,Multi-site networks,W3_L3.5: Multiple facilities location - 1,0,1349,1349,https://www.youtube.com/watch?v=JhLgRl_ptVQ&t=0s
+3,Facility location analytics,Multi-site networks,W3_L3.8: Facility location problem tutorial,0,1002,1002,https://www.youtube.com/watch?v=bdy2qg6dwac&t=0s
+4,Digital sourcing,Supplier selection and risk,W4_L4.1: Sourcing decisions 1,0,1153,1153,https://www.youtube.com/watch?v=8drkP2igEKU&t=0s
+4,Digital sourcing,Supplier selection and risk,W4_L4.2: Sourcing decisions 2,0,1471,1471,https://www.youtube.com/watch?v=ZE8Ce9v6O9w&t=0s
+4,Digital sourcing,Supplier selection and risk,W4_L4.3: Sourcing decisions 3,0,1241,1241,https://www.youtube.com/watch?v=x_sRFz1Qjq4&t=0s
+4,Digital sourcing,Supplier selection and risk,W4_L4.4: Supplier segmentation,0,995,995,https://www.youtube.com/watch?v=dWbk1QKlYJA&t=0s
+4,Digital sourcing,Product and association analytics,W10_L10.3: Industry 4.0 in product management,0,679,679,https://www.youtube.com/watch?v=Wu6mADEtCv0&t=0s
+4,Digital sourcing,Product and association analytics,W4_L4.5: Apriori algorithm,0,993,993,https://www.youtube.com/watch?v=7bJIRU7Xtr0&t=0s
+4,Digital sourcing,Product and association analytics,W4_L4.6: Apriori algorithm implementation,0,668,668,https://www.youtube.com/watch?v=rxo0aEu1S3A&t=0s
+5,Inventory optimization,Order sizes and uncertain demand,W5_L5.1: Deterministic inventory - EOQ,0,2380,2380,https://www.youtube.com/watch?v=ElLg5VPVBxE&t=0s
+5,Inventory optimization,Order sizes and uncertain demand,W5_L5.2: Probabilistic inventory - news vendor problem,0,1846,1846,https://www.youtube.com/watch?v=qF0hh_J-Y4E&t=0s
+5,Inventory optimization,Dynamic inventory planning,W5_L5.3: Deterministic dynamic inventory - bellman equation 1,0,2230,2230,https://www.youtube.com/watch?v=6pnzwatJJu4&t=0s
+5,Inventory optimization,Dynamic inventory planning,W5_L5.4: Deterministic dynamic inventory - bellman equation 2,0,744,744,https://www.youtube.com/watch?v=-7jpJAUZsLA&t=0s
+6,Stochastic decision systems,Inventory under uncertainty,W6_L6.2: Stochastic inventory,0,3757,3757,https://www.youtube.com/watch?v=iE5M0uXvwxo&t=0s
+6,Stochastic decision systems,Policies and value iteration,W6_L6.3: Tutorial - value iteration,0,920,920,https://www.youtube.com/watch?v=TruAn9D19pU&t=0s
+6,Stochastic decision systems,Policies and value iteration,W6_L6.4: Tutorial - policy iteration,0,398,398,https://www.youtube.com/watch?v=TEx5By9_Alo&t=0s
+6,Stochastic decision systems,Policies and value iteration,Live_Dynamic Inventory Management using AI,0,2125,2125,https://www.youtube.com/watch?v=pIQBrCW8_aE&t=0s
+7,Connected supply networks,Material flow across stages,W7_L7.1: Inventory management in a complex network,0,664,664,https://www.youtube.com/watch?v=yToSjbDCFPY&t=0s
+7,Connected supply networks,Material flow across stages,W7_L7.2: Material flow in a complex network,0,1292,1292,https://www.youtube.com/watch?v=HtqoADNZf4M&t=0s
+7,Connected supply networks,Material flow across stages,W7_L7.3: Inventory management at various stages,0,974,974,https://www.youtube.com/watch?v=S2xACLWPqRk&t=0s
+7,Connected supply networks,Allocation and fulfilment,W7_L7.4: Inventory decisions,0,1374,1374,https://www.youtube.com/watch?v=I4ROtCpSrE0&t=0s
+7,Connected supply networks,Allocation and fulfilment,W7_L7.5: Case on inventory allocation,0,1378,1378,https://www.youtube.com/watch?v=G9VpgwbKwXg&t=0s
+7,Connected supply networks,Allocation and fulfilment,W7_L7.6: Multi channel and omni-channel retailing,0,648,648,https://www.youtube.com/watch?v=VZzATRrHEVU&t=0s
+7,Connected supply networks,Allocation and fulfilment,W9_L9.3: Logistics and distribution management - mode selection,0,870,870,https://www.youtube.com/watch?v=JQCdCw55pss&t=0s
+8,Industrial IoT and digital twins,Connected assets and predictive maintenance,W8_L8.1: IoT,0,2753,2753,https://www.youtube.com/watch?v=ZE9-wr5ppgk&t=0s
+8,Industrial IoT and digital twins,Connected assets and predictive maintenance,W8_L8.4: Predictive maintenance,0,1221,1221,https://www.youtube.com/watch?v=v-3Bbz15frU&t=0s
+8,Industrial IoT and digital twins,"Simulation, ERP and digital twins",W10_L10.4: Simulation and erp - an introduction,0,1422,1422,https://www.youtube.com/watch?v=EKqYxlVYoas&t=0s
+8,Industrial IoT and digital twins,"Simulation, ERP and digital twins",W10_L10.5: Digital twins - concepts and principles,0,1212,1212,https://www.youtube.com/watch?v=4B7geeh6KxQ&t=0s
+8,Industrial IoT and digital twins,"Simulation, ERP and digital twins",W10_L10.2: Digitalization in manufacturing industry,837,1429,592,https://www.youtube.com/watch?v=nd3w_0YgGEo&t=837s
+9,Time series forecasting,Trends and seasonality,W8_L8.2: Time series forecasting,0,3564,3564,https://www.youtube.com/watch?v=T95ATs-cVAs&t=0s
+9,Time series forecasting,Forecasting in practice,W8_L8.3: Excel based forecasting,0,1458,1458,https://www.youtube.com/watch?v=wDFBfZJWAVM&t=0s
+9,Time series forecasting,Forecasting in practice,Timeseries forecasting and their use cases,0,2178,2178,https://www.youtube.com/watch?v=0JZZi9PDSYg&t=0s
+10,Intelligent logistics,Distribution planning,W9_L9.1: Logistics and distribution management - introduction and concepts,0,3268,3268,https://www.youtube.com/watch?v=kKTHRW_ucig&t=0s
+10,Intelligent logistics,Routing and delivery performance,W9_L9.4: Logistics and distribution management - travelling salesman problem,0,1220,1220,https://www.youtube.com/watch?v=5YnJnQ4DJW8&t=0s
+10,Intelligent logistics,Routing and delivery performance,W9_L9.5: Logistics and distribution management - vehicle routing problem,0,1242,1242,https://www.youtube.com/watch?v=o5HH7KPlFus&t=0s
+10,Intelligent logistics,Routing and delivery performance,W9_L9.2: Logistics and distribution management - performance and relationship,0,1470,1470,https://www.youtube.com/watch?v=p3-JiamZALw&t=0s
+11,AI in manufacturing,Industrial machine learning,W12_L12.1: Al in manufacturing - part 1,0,1428,1428,https://www.youtube.com/watch?v=gxn263lzgkI&t=0s
+11,AI in manufacturing,Industrial machine learning,W12_L12.2: Al in manufacturing - part 2,0,1975,1975,https://www.youtube.com/watch?v=q5W01ofAvGo&t=0s
+11,AI in manufacturing,Model lifecycle and monitoring,AI/DS - MLDLC (Machine Learning Development Lifecycle) Execution Methodology,0,3797,3797,https://www.youtube.com/watch?v=1xReTN6exhQ&t=0s
